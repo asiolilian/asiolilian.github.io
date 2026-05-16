@@ -1,0 +1,51 @@
+*body
+{
+    padding: 0%;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+nav
+{
+    padding: 20px;
+    background-color: rgb(8, 92, 64);
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: rgb(205, 106, 106);
+    font-size: larger;
+}
+img{
+    border-radius: 50px;
+    border:ro rgb(98, 131, 177);
+    color: rgb(9, 9, 171);
+    padding: 5px;
+    width: 125px;
+    filter: hue-rotate(60);
+}
+.cont p{
+    max-width: 300px;
+    gap: 20px;
+    align-items: center;
+}
+footer{
+    background-color: rgb(144, 93, 195);
+    padding: 15px 30px;
+    margin-top: 50px;
+    text-align: center;
+}
+table{
+    background-color: rgb(164, 29, 29);
+    width: 70px;
+}
+th,td{
+    border: 1px solid skyblue;
+}
+forms{
+    border-radius: 5px;
+    width: 300px;
+    padding: 10px;
+    margin: 10px;
+}
+input,textarea,select{
+
+}
+
