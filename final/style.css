@@ -1,0 +1,47 @@
+
+nav{
+    background-color: blue;
+    padding: 15px;
+    gap: 100px;
+}
+nav a{
+    color: black;
+    font-size: 30px;
+     font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+nav a:hover{
+    color: blueviolet;
+}
+body{
+    background-color: aquamarine;
+    margin: 0;
+}
+footer{
+    background-color: rgb(173, 110, 175);
+    text-align: center;
+    padding: 15px;
+    margin-top:50px ;
+}
+table{
+    background-color: rgb(160, 108, 108);
+    width: 70px;
+}
+th,td{
+    border: 1px solid skyblue;
+}
+forms{
+    border-radius: 5px;
+    width: 300px;
+    padding: 10px;
+    margin: 10px;
+}
+img{
+    border-radius: 50px;
+    border:ro rgb(98, 131, 177);
+    color: rgb(28, 87, 44);
+    padding: 200px;
+    filter: hue-rotate(60);
+
+
+}
+    
